@@ -32,5 +32,5 @@ Each branch shows a different stage of the integration:
 ## Related
 
 - [SVAR React Gantt docs](https://docs.svar.dev/react/gantt/)
-- [Next.js integration guide](https://docs.svar.dev/react/gantt/category/nextjs)
+- [Next.js integration guide](https://docs.svar.dev/react/gantt/integration-guides/nextjs/)
 - [Source code and issues](https://github.com/svar-widgets/react-gantt)

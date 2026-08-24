@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SVAR React Gantt + Next.js
 
-## Getting Started
+An interactive Gantt chart in a Next.js app — built with the open-source [SVAR React Gantt](https://svar.dev/react/gantt/) widget, TypeScript, and SQLite.
 
-First, run the development server:
+## Quick Start
 
-```bash
+```
+git clone https://github.com/svar-widgets/react-gantt-demo-nextjs.git
+cd react-gantt-demo-nextjs
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Branches
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Each branch shows a different stage of the integration:
 
-## Learn More
+- [`basic`](https://github.com/svar-widgets/react-gantt-demo-nextjs/tree/basic) — client-side only, no backend
+- [`backend`](https://github.com/svar-widgets/react-gantt-demo-nextjs/tree/backend) — adds REST API + SQLite persistence
+- [`main`](https://github.com/svar-widgets/react-gantt-demo-nextjs/tree/main) — full demo (same as `backend` for now)
 
-To learn more about Next.js, take a look at the following resources:
+## Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Gantt chart with toolbar, editor widget, and task dependencies
+- Row reordering and drag-and-drop
+- Task hierarchy (parent-child) with summary and milestone types
+- REST API routes backed by SQLite (better-sqlite3)
+- Handles Next.js specifics: CSS imports, SSR hydration, full-page layout
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Related
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [SVAR React Gantt docs](https://docs.svar.dev/react/gantt/)
+- [Next.js integration guide](https://docs.svar.dev/react/gantt/integration-guides/nextjs/)
+- [Source code and issues](https://github.com/svar-widgets/react-gantt)
